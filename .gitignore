@@ -1,0 +1,14 @@
+# Секреты — НИКОГДА не коммитить
+.env
+*.token
+BOT_TOKEN*
+
+# Рабочие файлы бота
+encrypted_*.json
+decrypted_*
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
